@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniLang Compiler</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="brand"><span class="brand-mark">&gt;_</span> MiniLang Compiler</div>
+        <p>Custom language lexer, parser, semantic analyzer and interpreter</p>
+      </div>
+      <button id="themeToggle" class="icon-button" title="Toggle theme" aria-label="Toggle theme">☼</button>
+    </header>
+
+    <section class="toolbar">
+      <div class="toolbar-left">
+        <span class="status-dot"></span>
+        <strong>main.mini</strong>
+        <span id="statusText">Ready</span>
+      </div>
+      <div class="toolbar-actions">
+        <button id="clearBtn" class="secondary-button">Clear</button>
+        <button id="runBtn" class="run-button"><span>▶</span> Run</button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="editor-panel">
+        <div class="panel-title"><span>Source Code</span><span id="lineCount">1 line</span></div>
+        <div class="editor-wrap">
+          <pre id="lineNumbers" aria-hidden="true">1</pre>
+          <textarea id="codeEditor" spellcheck="false" aria-label="MiniLang source code"></textarea>
+        </div>
+      </div>
+
+      <aside class="output-panel">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="output">Output</button>
+          <button class="tab" data-tab="tokens">Tokens</button>
+          <button class="tab" data-tab="ast">AST</button>
+        </div>
+        <div id="outputPane" class="tab-pane active">
+          <pre id="output">Ready. Press Run to compile and execute.</pre>
+        </div>
+        <div id="tokensPane" class="tab-pane"><pre id="tokens"></pre></div>
+        <div id="astPane" class="tab-pane"><pre id="ast"></pre></div>
+      </aside>
+    </section>
+  </main>
+  <script src="compiler.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
