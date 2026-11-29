@@ -18,6 +18,10 @@ Then open `http://localhost:8080`.
 
 Create a **Static Site** connected to this GitHub repository. Set the publish directory to `.` and leave the build command empty. The site serves `index.html` from the repository root.
 
+- **Live site:** https://mini-compiler-zion.onrender.com
+- **Render service:** `mini-compiler` (Static Site, `main` branch, publish directory `.`)
+- **Deploys:** Render automatically deploys when changes are pushed to `main`.
+
 ## Python Desktop Version
 
 Run:
